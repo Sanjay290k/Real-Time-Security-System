@@ -1,2 +1,11 @@
-# Real-Time-Security-System
-AI-powered entry/exit logging system. Captures faces at entry, runs face + age detection, retrieves linked mobile numbers, stores secure visit records with timestamps. Built for public spaces and buildings to replace manual logbooks with searchable data.
+
+  # Real-Time Security System
+
+  This is a code bundle for Real-Time Security System. The original project is available at https://www.figma.com/design/Cc7mv56mFh0FXzoLx1GZn3/Real-Time-Security-System.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
